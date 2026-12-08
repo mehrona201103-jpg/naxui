@@ -1,0 +1,13 @@
+{
+  "name": "nax-ui",
+  "version": "2.0.0",
+  "private": true,
+  "description": "NAX-UI — Secure Hacker Terminal",
+  "scripts": {
+    "start": "serve -s . -l ${PORT:-3000}",
+    "dev": "serve -s . -l 3000"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
